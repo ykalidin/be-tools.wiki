@@ -1,5 +1,3 @@
-# Running an inMemory Application
-
 * For this deployment, the sample YAML files are available at BE_HOME->cloud->kubernetes->cloud_name->inmemory
 
 * Your TIBCO BusinessEvents application Docker image must be uploaded to respective cloud Container Registry.
@@ -30,6 +28,6 @@
 
 ## Testing
 
-* See [Testing](Testing.md)
+* See [Testing](Testing)
 
 **Parent topic:** [Running an Application](Running%20an%20Application)

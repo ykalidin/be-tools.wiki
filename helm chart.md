@@ -1,7 +1,3 @@
-# BE Helm Chart
-
-## Introduction
-
 This chart installs TIBCO BusinessEvents application deployment on a [Kubernetes](http://kubernetes.io) cluster using the [Helm](https://helm.sh) package manager.
 
 ## Prerequisites Details
@@ -82,7 +78,7 @@ The command removes all the Kubernetes components associated with the chart
 
 ## Testing
 
-* See [Testing](Testing.md)
+* See [Testing](Testing)
 
 ## Additional Information
 

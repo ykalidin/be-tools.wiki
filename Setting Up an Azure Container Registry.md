@@ -1,5 +1,3 @@
-# Setting Up an Azure Container Registry
-
 Microsoft Azure uses the Azure Container Registry for securely building and deploying your applications. To create an Azure Container Registry, you need to create an Azure Resource group. An Azure resource group is a logical container into which Azure resources are deployed and managed.
 
 For more information about commands used in the following procedure, see [Microsoft Azure CLI documentation](https://docs.microsoft.com/en-us/cli/azure/?view=azure-cli-latest).

@@ -1,5 +1,3 @@
-# Running an Application with Shared All Persistence
-
 * For the shared all persistence, configure a database server and define a storage for its database. For example, you can use a MySQL server for database connections. To implement the database, you can use the `mysql` container from the Docker hub. Provide the database connection details in the cache and inference agent configuration files. Define a Storage Class respective to cloud provider for storage class provisioner to provision storage \(persistent volume claim\) for the MySQL database.
 
 * For this deployment, the sample YAML files are available at BE_HOME->cloud->kubernetes->cloud_name->cache->shared-all.
@@ -101,6 +99,6 @@
 
 ## Testing
 
-* See [Testing](Testing.md)
+* See [Testing](Testing)
 
 **Parent topic:**[Running an Application](Running%20an%20Application)

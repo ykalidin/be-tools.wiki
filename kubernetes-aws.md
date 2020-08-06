@@ -1,5 +1,3 @@
-# TIBCO BusinessEvents on Microsoft AWS Based Kubernetes
-
 You can run any TIBCO BusinessEvents application on Microsoft AWS based Kubernetes cluster and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. You can also manage business rules through WebStudio by running RMS on Microsoft AWS based Kubernetes cluster.
 
 * There are options available to create AWS Container platform:

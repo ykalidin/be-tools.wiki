@@ -1,5 +1,3 @@
-# Introduction
-
 This page describes Kubernetes setup and deployments for TIBCO BusinessEvents
 
 * [Cluster Setup](TIBCO-BusinessEvents-on-Kubernetes)

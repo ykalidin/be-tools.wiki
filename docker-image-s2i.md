@@ -1,5 +1,3 @@
-# Introduction
-
 [Openshift's Source-to-Image (S2I)](https://docs.openshift.com/container-platform/3.6/creating_images/s2i.html) is a framework for building reproducible container images making it super easy for developers to provide application source code as an input and produce a new image that runs the assembled application as output.
 
 

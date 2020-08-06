@@ -1,6 +1,3 @@
-# AWS EFS File system
-
-
 1.  In AWS, create an EFS file system.
 
     For more information on the steps to create an EFS file system, see [Amazon EFS documentation](https://docs.aws.amazon.com/efs/latest/ug/gs-step-two-create-efs-resources.html). Specify the Kubernetes cluster Virtual Private Cloud \(**VPC**\) and **Security Group** while creating a mount target for the file system. On the File Systems page, verify that the mount target shows the **Life Cycle State** as Available. Under **File system access**, you see the file system **DNS name**. Make a note of this DNS name.
@@ -55,5 +52,5 @@
 
     After successful mounting, PVCs on EFS are available for uploading files.
 
-**Next Topic**: Continue to [RMS Deployments](Running-on-RMS.md)
+**Next Topic**: Continue to [RMS Deployments](Running-on-RMS)
 

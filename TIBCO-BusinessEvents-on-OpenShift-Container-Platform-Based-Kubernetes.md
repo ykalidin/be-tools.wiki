@@ -1,5 +1,3 @@
-# OpenShift Container Platform Based Kubernetes
-
 You can run any TIBCO BusinessEvents application on OpenShift Container Platform based Kubernetes cluster and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. You can also manage business rules through WebStudio by running RMS on OpenShift Container Platform based Kubernetes cluster.
 
 For details, see [OpenShift Container Platform documentation](https://docs.openshift.com/container-platform).

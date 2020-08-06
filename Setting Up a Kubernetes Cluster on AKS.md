@@ -1,5 +1,3 @@
-# Setting Up a Kubernetes Cluster on AKS
-
 Azure Kubernetes Services \(AKS\) manages the Kubernetes environment and provides options to quickly deploy Kubernetes cluster.
 
 Set up the Azure Container Registry and push the application Docker image to it, see [Setting Up an Azure Container Registry](Setting%20Up%20an%20Azure%20Container%20Registry).

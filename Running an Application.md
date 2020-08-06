@@ -1,5 +1,3 @@
-# Running BusinessEvents Application
-
 You can deploy a TIBCO BusinessEvents application in the Kubernetes cluster.
 
 ## Prereqisites

@@ -1,5 +1,3 @@
-# Testing BE application
-
 ## Key points
 
 * To list all kubernetes objects, run below command

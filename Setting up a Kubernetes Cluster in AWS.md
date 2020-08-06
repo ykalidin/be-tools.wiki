@@ -1,5 +1,3 @@
-# Setting up a Kubernetes Cluster on AWS
-
 Set up a Kubernetes cluster with AWS for running TIBCO BusinessEvents® application.
 
 -   Download and install the following CLIs on your system:

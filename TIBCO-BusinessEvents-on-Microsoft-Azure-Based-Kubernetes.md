@@ -1,5 +1,3 @@
-# TIBCO BusinessEvents on Microsoft Azure Based Kubernetes
-
 You can run any TIBCO BusinessEvents application on Microsoft Azure based Kubernetes cluster and monitor them by using TIBCO BusinessEvents Enterprise Administrator Agent. You can also manage business rules through WebStudio by running RMS on Microsoft Azure based Kubernetes cluster.
 
 Microsoft Azure provides two storage options for persistent volumes:

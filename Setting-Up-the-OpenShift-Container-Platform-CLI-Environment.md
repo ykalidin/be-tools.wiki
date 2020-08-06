@@ -1,5 +1,3 @@
-# Azure OpenShift cluster setup
-
 ### Prerequisites
 * Azure subscription. You need to have access to [Azure portal](https://portal.azure.com/)
 * Install the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest)
