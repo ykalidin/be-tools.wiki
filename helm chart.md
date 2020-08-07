@@ -87,11 +87,9 @@ Below dependencies are included in BE helm charts
 1. [MySQL chart](https://github.com/kubernetes/charts/tree/master/stable/mysql): It installs MySQL deployment for the database requirements of the backingstore BE applications.
 2. [efs-provisioner chart](https://github.com/helm/charts/tree/master/stable/efs-provisioner): Used to fulfill PersistentVolumeClaims with EFS PersistentVolumes for the BE applications.
 
-The persisent volumes are created as folders with in an AWS EFS filesystem.
-
-https://aws.amazon.com/efs/
+The persisent volumes are created as folders with in an [AWS EFS](https://aws.amazon.com/efs/)
 
 ### StatefulSet and persistent volumes Details
 
-* http://kubernetes.io/docs/concepts/abstractions/controllers/statefulsets/
-* https://kubernetes.io/docs/concepts/storage/persistent-volumes/
+* [Statefulsets](http://kubernetes.io/docs/concepts/abstractions/controllers/statefulsets/)
+* [Persistent-volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)

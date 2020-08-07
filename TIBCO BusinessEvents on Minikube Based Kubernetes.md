@@ -28,6 +28,6 @@ minikube  start --cpus  <cpus>  --memory  <memory> --mount --mount-string ="host
 
 ## Next Steps
 
-* How to deploy TIBCO BusinessEvents application is available [here](deployments) 
+* How to deploy TIBCO BusinessEvents application is available [here] 
 
 

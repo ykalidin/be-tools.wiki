@@ -2,7 +2,7 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
 
 **Note:** You can build only Linux container \(and not Windows container\) of TIBCO BusinessEvents Enterprise Administrator Agent.
 
--   See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin).
+-   See [Preparing for TIBCO BusinessEvents Containerization](Before%20You%20Begin#preparing-for-tibco-businessevents-containerization).
 -   Docker image of TIBCO Enterprise Administrator server. For instructions, see readme at TEA_HOME/docker in the TIBCO Enterprise Administrator installation.
 -   A TIBCO BusinessEvents application running on kubernetes cluster. See [Running an Application](Running%20an%20Application).
 
@@ -31,15 +31,10 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
     kubectl create -f <kubernetes_object.yaml>
     ```
 
-    For example, create the Kubernetes objects by using the sample YAML files mentioned in [Sample YAML Files for TIBCO BusinessEvents Enterprise Administrator Agent](Sample%20YAML%20Files%20for%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent#).
-
     ```
     kubectl create -f k8s-authorization.yaml
-
     kubectl create -f beteagentdeployment.yaml
-
     kubectl create -f beteagentinternalservice.yaml
-
     ```
 
 6.  \(Optional\) If required, you can check logs of TIBCO BusinessEvents Enterprise Administrator Agent pod.
@@ -54,7 +49,6 @@ To monitor TIBCO BusinessEvents applications running on kubernetes cluster, run 
 
     ```
     kubectl get pods
-
     kubectl logs beteagentdeployment-86d75d5fbc-z9gqt
     ```
 

@@ -10,5 +10,5 @@ You can deploy a TIBCO BusinessEvents application in the Kubernetes cluster.
 ## BE Application Deployment
 
 * Application deployment in kubernetes can be done using two approaches
-    * Using [Kubernetes yaml files](kubernetes%20yaml%20files)
-    * Using [Helm charts](helm%20chart)
+    * Using [Kubernetes yaml files](Kubernetes%20yaml%20files)
+    * Using [Helm charts](Helm%20Chart)

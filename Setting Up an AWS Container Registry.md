@@ -1,5 +1,3 @@
-# Setting Up an AWS Container Registry
-
 Amazon AWS uses the AWS Container Registry for securely building and deploying your applications.
 
 
@@ -33,4 +31,4 @@ docker push <aws_account_id>.dkr.ecr.<region>.amazonaws.com/fdcache:01
 
 ## Next Steps
 
-* How to deploy TIBCO BusinessEvents application is available [here](deployments)
+* How to deploy TIBCO BusinessEvents application is available [here]

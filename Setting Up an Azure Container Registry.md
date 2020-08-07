@@ -73,4 +73,4 @@ For more information about commands used in the following procedure, see [Micros
 
 ## Next Steps
 
-* How to deploy TIBCO BusinessEvents application is available [here](deployments)
+* How to deploy TIBCO BusinessEvents application is available [here]

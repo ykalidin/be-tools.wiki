@@ -9,6 +9,6 @@ You can use Enterprise Pivotal Container Service \(PKS\) on Google Cloud Platfor
 
 ## Application Deployment
 
-* Once the cluster setup is ready. You can now deploy [TIBCO BusinessEvents Applications](deployments)
+* Once the cluster setup is ready. You can now deploy [TIBCO BusinessEvents Applications]
 
 Continue to Kubernetes Deployments

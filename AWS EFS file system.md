@@ -6,7 +6,7 @@
 
 2.  Create the EFS provisioner and other associated resources. Specify all the connection setup values for the EFS file system in a manifest.yaml file and run the `kubectl` command to create the EFS provisioner.
 
-    1.  Download the sample manifest.yaml file from [https://raw.githubusercontent.com/kubernetes-incubator/external-storage/master/aws/efs/deploy/manifest.yaml](https://raw.githubusercontent.com/kubernetes-incubator/external-storage/master/aws/efs/deploy/manifest.yaml) and edit it according to your setup.
+    1.  Download the sample manifest.yaml [file](https://raw.githubusercontent.com/kubernetes-incubator/external-storage/master/aws/efs/deploy/manifest.yaml) and edit it according to your setup.
 
     2.  In the `configmap` section, specify **File System ID** of the newly created EFS as the value of the `file.system.id:` variable and **Availability Zone** of the newly created EFS as the value of the `aws.region:` variables.
 
@@ -48,7 +48,7 @@
 
 6.  Mount the EFS file system into the Kubernetes EC2 instance nodes.
 
-    For more information on how to mount EFS file system on EC2 instance, refer AWS Documentation at [https://docs.aws.amazon.com/efs/latest/ug/mounting-fs.html](https://docs.aws.amazon.com/efs/latest/ug/mounting-fs.html).
+    For more information on how to mount EFS file system on EC2 instance, refer [AWS Documentation](https://docs.aws.amazon.com/efs/latest/ug/mounting-fs.html).
 
     After successful mounting, PVCs on EFS are available for uploading files.
 
