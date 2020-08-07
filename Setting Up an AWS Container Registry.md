@@ -31,4 +31,4 @@ docker push <aws_account_id>.dkr.ecr.<region>.amazonaws.com/fdcache:01
 
 ## Next Steps
 
-* How to deploy TIBCO BusinessEvents application is available [here]
+* How to deploy TIBCO BusinessEvents application is available [here](Deployments)
